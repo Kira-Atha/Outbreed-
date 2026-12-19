@@ -673,7 +673,7 @@ h3 {
 }
 
 .media-frame--portrait {
-    min-height: 34rem;
+    aspect-ratio: 1;
 }
 
 .media-frame--portrait > img {
