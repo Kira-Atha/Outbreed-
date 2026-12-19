@@ -58,6 +58,14 @@ document.querySelectorAll("[data-specimens]").forEach((specimens) => {
     });
 });
 
+document.querySelectorAll(".faction-list__item").forEach((faction) => {
+    faction.addEventListener("toggle", () => {
+        if (faction.open) {
+            faction.scrollIntoView({ block: "start", behavior: "instant" });
+        }
+    });
+});
+
 document.querySelectorAll("[data-year]").forEach((node) => {
     node.textContent = String(new Date().getFullYear());
 });

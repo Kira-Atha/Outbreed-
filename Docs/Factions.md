@@ -2,6 +2,8 @@
 
 La section "Ceux qui restent" de `index.html` présente les citoyens d'Azurnox, puis les factions par force de signal. Chaque élément utilise un couple natif `details` et `summary`. Le nom de groupe `factions-azurnox` permet d'ouvrir une seule fiche à la fois sur les navigateurs qui prennent en charge le groupement. L'ouverture fonctionne au clavier et sans JavaScript.
 
+À l'ouverture d'une fiche, `script.js` aligne son en-tête sous la navigation fixe avec le retrait de défilement commun défini dans `styles.css`. Le défilement est immédiat après le changement d'état des fiches. Fermer une fiche ne déclenche aucun défilement automatique.
+
 La fiche des citoyens décrit leur quotidien depuis la Rupture et les métiers qui permettent aux stations de fonctionner. Les autres fiches affichent une mission courte, puis leurs personnages ou leurs rangs. Les deux membres d'un duo partagent une seule carte. La fiche du Dernier Rempart affiche "En construction".
 
 Les aperçus de personnages se trouvent dans `assets/factions/personnages`. Pour remplacer un aperçu, exporter depuis Unity ou PixelLab les images consécutives d'une action dans une seule direction. Utiliser une animation complète avec le nombre d'images et la cadence de cette action. Les actions et les angles sont choisis parmi les séquences disponibles avant publication. Les angles utilisés vont du sud à l'est ou à l'ouest, avec les deux diagonales sud.
