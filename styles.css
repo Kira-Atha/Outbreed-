@@ -164,22 +164,12 @@ a {
 }
 
 .brand {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.75rem;
-    color: var(--green-bright);
-    font: 700 0.84rem/1 var(--mono);
-    letter-spacing: 0.22em;
-    text-decoration: none;
+    width: min(11.25rem, 45vw);
 }
 
-.brand__signal {
-    width: 0.65rem;
-    height: 0.65rem;
-    border: 1px solid var(--selection);
-    background: var(--selection);
-    box-shadow: 0 0 1rem rgba(128, 255, 145, 0.8);
-    animation: signal-pulse 2.4s ease-in-out infinite;
+.brand img {
+    width: 100%;
+    height: auto;
 }
 
 .site-nav {
@@ -1001,11 +991,6 @@ h3 {
 .js [data-reveal].is-visible {
     opacity: 1;
     transform: translateY(0);
-}
-
-@keyframes signal-pulse {
-    0%, 100% { opacity: 0.45; box-shadow: 0 0 0.5rem rgba(128, 255, 145, 0.35); }
-    50% { opacity: 1; box-shadow: 0 0 1.2rem rgba(128, 255, 145, 0.9); }
 }
 
 @keyframes terminal-scan {
