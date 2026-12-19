@@ -844,6 +844,7 @@ h3 {
 }
 
 .faction-list {
+    --faction-logo-size: 88px;
     border-top: 1px solid var(--line);
 }
 
@@ -853,20 +854,31 @@ h3 {
     gap: 1.5rem;
     padding: 1.8rem 0;
     border-bottom: 1px solid var(--line);
-    grid-template-columns: 2.5rem minmax(0, 1fr) auto;
+    grid-template-columns: var(--faction-logo-size) minmax(0, 1fr) 13rem;
 }
 
-.faction-list article > span,
-.faction-list article > b {
-    color: var(--violet-soft);
-    font: 600 0.65rem/1.7 var(--mono);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+.faction-list__logo {
+    width: var(--faction-logo-size);
+    height: var(--faction-logo-size);
+    padding: 7px;
+    border: 1px solid var(--line-strong);
+    background: var(--panel);
+    object-fit: contain;
 }
 
-.faction-list article > b {
+.faction-list__logo--inconnu {
+    display: grid;
+    place-items: center;
     color: var(--text-dim);
-    font-weight: 500;
+    font: 500 1.75rem/1 var(--mono);
+}
+
+.faction-list__signal {
+    color: var(--text-dim);
+    font: 500 0.7rem/1.7 var(--mono);
+    letter-spacing: 0.08em;
+    text-align: right;
+    text-transform: uppercase;
 }
 
 .faction-list h3 {
@@ -1160,11 +1172,13 @@ h3 {
     }
 
     .faction-list article {
-        grid-template-columns: 2rem 1fr;
+        gap: 0.65rem 1rem;
+        grid-template-columns: var(--faction-logo-size) minmax(0, 1fr);
     }
 
-    .faction-list article > b {
+    .faction-list__signal {
         grid-column: 2;
+        text-align: left;
     }
 
     .archive-card {
