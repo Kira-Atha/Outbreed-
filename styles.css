@@ -474,10 +474,6 @@ h3 {
     text-align: right;
 }
 
-.terminal__data .terminal__warning {
-    color: var(--amber);
-}
-
 .terminal__meter {
     margin: 0 1.5rem;
     color: var(--text-dim);
