@@ -832,11 +832,30 @@ h3 {
     list-style: none;
 }
 
-.family-card li {
-    padding: 0.28rem 0.48rem;
+.family-card li button {
+    min-height: 2rem;
+    padding: 0.4rem 0.55rem;
     border: 1px solid rgba(128, 255, 145, 0.16);
+    background: transparent;
     color: #b8c9bc;
-    font: 500 0.68rem/1 var(--mono);
+    font: 500 0.75rem/1 var(--mono);
+    cursor: pointer;
+}
+
+.family-card li button:hover {
+    border-color: var(--family-color);
+    color: var(--family-color);
+}
+
+.family-card li button[aria-pressed="true"] {
+    border-color: var(--family-color);
+    background: color-mix(in srgb, var(--family-color) 20%, var(--panel-deep));
+    color: var(--family-color);
+}
+
+.family-card li button:focus-visible {
+    outline: 2px solid var(--family-color);
+    outline-offset: 2px;
 }
 
 .faction-list {
