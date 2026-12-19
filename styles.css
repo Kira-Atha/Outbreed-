@@ -848,13 +848,53 @@ h3 {
     border-top: 1px solid var(--line);
 }
 
-.faction-list article {
-    display: grid;
-    align-items: start;
-    gap: 1.5rem;
-    padding: 1.8rem 0;
+.faction-list__item {
     border-bottom: 1px solid var(--line);
-    grid-template-columns: var(--faction-logo-size) minmax(0, 1fr) 13rem;
+}
+
+.faction-list__summary {
+    display: grid;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.25rem 0;
+    grid-template-columns: var(--faction-logo-size) minmax(0, 1fr) 13rem 1rem;
+    cursor: pointer;
+    list-style: none;
+}
+
+.faction-list__summary::-webkit-details-marker {
+    display: none;
+}
+
+.faction-list__summary:hover,
+.faction-list__item[open] > .faction-list__summary {
+    background: var(--panel-deep);
+}
+
+.faction-list__summary:focus-visible {
+    outline: 2px solid var(--green-bright);
+    outline-offset: -2px;
+}
+
+.faction-list__summary::after {
+    content: "";
+    grid-column: 4;
+    grid-row: 1;
+    width: 0.55rem;
+    height: 0.55rem;
+    border-right: 1px solid var(--green-bright);
+    border-bottom: 1px solid var(--green-bright);
+    transform: rotate(45deg);
+}
+
+.faction-list__item[open] > .faction-list__summary::after {
+    transform: rotate(225deg);
+}
+
+.faction-list__name {
+    color: var(--green-bright);
+    font-size: 1.3rem;
+    font-weight: 700;
 }
 
 .faction-list__logo {
@@ -881,15 +921,56 @@ h3 {
     text-transform: uppercase;
 }
 
-.faction-list h3 {
-    margin-bottom: 0.35rem;
-    color: var(--green-bright);
-    font-size: 1.3rem;
+.faction-list__details {
+    padding: 1.25rem 0 1.8rem calc(var(--faction-logo-size) + 1.5rem);
 }
 
-.faction-list p {
+.faction-list__details h3 {
+    margin: 1.25rem 0 0.65rem;
+    color: var(--green-bright);
+    font-size: 1rem;
+}
+
+.faction-list__details p {
     max-width: 45rem;
+    margin: 0 0 0.75rem;
+    color: var(--text-dim);
+}
+
+.faction-roster {
+    display: grid;
+    gap: 0.75rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 11rem), 1fr));
+    padding: 0;
     margin: 0;
+    list-style: none;
+}
+
+.faction-roster li {
+    display: grid;
+    justify-items: center;
+    align-content: start;
+    gap: 0.35rem;
+    padding: 0.65rem;
+    border: 1px solid var(--line);
+    background: var(--panel-deep);
+    text-align: center;
+}
+
+.faction-roster__sprites {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.faction-roster img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.faction-roster small {
     color: var(--text-dim);
 }
 
@@ -1171,14 +1252,26 @@ h3 {
         min-height: auto;
     }
 
-    .faction-list article {
+    .faction-list__summary {
         gap: 0.65rem 1rem;
-        grid-template-columns: var(--faction-logo-size) minmax(0, 1fr);
+        grid-template-columns: var(--faction-logo-size) minmax(0, 1fr) 1rem;
+    }
+
+    .faction-list__summary::after {
+        grid-column: 3;
+    }
+
+    .faction-list__logo {
+        grid-row: span 2;
     }
 
     .faction-list__signal {
         grid-column: 2;
         text-align: left;
+    }
+
+    .faction-list__details {
+        padding-inline-start: 0;
     }
 
     .archive-card {

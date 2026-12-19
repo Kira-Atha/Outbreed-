@@ -254,54 +254,211 @@
         <section id="factions" class="section section-shell" aria-labelledby="titre-factions">
             <div class="section-heading" data-reveal>
                 <p class="kicker">05 / Signaux humains</p>
-                <h2 id="titre-factions">Les factions d'Azurnox</h2>
+                <h2 id="titre-factions">Ceux qui restent</h2>
                 <p>
                     Depuis la Rupture, l'autorité de la Fédération se fragmente.
-                    Sur Azurnox, chaque faction défend sa propre vision de la survie.
+                    Les factions et les habitants d'Azurnox s'organisent pour survivre.
                 </p>
             </div>
 
             <div class="faction-list" data-reveal>
-                <article>
-                    <img class="faction-list__logo" src="assets/factions/federation-azurnoxienne.png" alt="" width="88" height="88" loading="lazy" decoding="async">
-                    <div>
-                        <h3>La Fédération Azurnoxienne</h3>
-                        <p>La Fédération reste le principal pouvoir politique d'Azurnox. Depuis la Rupture, certaines stations suivent encore ses directives.</p>
+                <details class="faction-list__item" name="factions-azurnox">
+                    <summary class="faction-list__summary">
+                        <img class="faction-list__logo" src="assets/factions/federation-azurnoxienne.png" alt="" width="88" height="88" loading="lazy" decoding="async">
+                        <span class="faction-list__name">La Fédération Azurnoxienne</span>
+                        <span class="faction-list__signal">Signal fort et stable</span>
+                    </summary>
+                    <div class="faction-list__details">
+                        <p>La Fédération maintient les institutions d'Azurnox et coordonne les stations qui suivent encore ses directives.</p>
+                        <h3>Personnages principaux</h3>
+                        <ul class="faction-roster">
+                            <li>
+                                <picture>
+                                    <source media="(prefers-reduced-motion: reduce)" srcset="assets/factions/personnages/responsable-du-confinement.png">
+                                    <img src="assets/factions/personnages/responsable-du-confinement.gif" alt="" width="64" height="64" loading="lazy" decoding="async">
+                                </picture>
+                                <span>Responsable du confinement</span>
+                            </li>
+                            <li>
+                                <picture>
+                                    <source media="(prefers-reduced-motion: reduce)" srcset="assets/factions/personnages/geneticienne.png">
+                                    <img src="assets/factions/personnages/geneticienne.gif" alt="" width="64" height="64" loading="lazy" decoding="async">
+                                </picture>
+                                <span>Généticienne</span>
+                            </li>
+                            <li>
+                                <picture>
+                                    <source media="(prefers-reduced-motion: reduce)" srcset="assets/factions/personnages/cryobiologiste.png">
+                                    <img src="assets/factions/personnages/cryobiologiste.gif" alt="" width="64" height="64" loading="lazy" decoding="async">
+                                </picture>
+                                <span>Cryobiologiste</span>
+                            </li>
+                            <li>
+                                <picture>
+                                    <source media="(prefers-reduced-motion: reduce)" srcset="assets/factions/personnages/xenobiologiste.png">
+                                    <img src="assets/factions/personnages/xenobiologiste.gif" alt="" width="64" height="64" loading="lazy" decoding="async">
+                                </picture>
+                                <span>Xénobiologiste</span>
+                            </li>
+                        </ul>
+                        <h3>Personnel de laboratoire</h3>
+                        <ul class="faction-roster">
+                            <li>
+                                <picture>
+                                    <source media="(prefers-reduced-motion: reduce)" srcset="assets/factions/personnages/technicienne-de-laboratoire.png">
+                                    <img src="assets/factions/personnages/technicienne-de-laboratoire.gif" alt="" width="64" height="64" loading="lazy" decoding="async">
+                                </picture>
+                                <span>Technicienne de laboratoire</span>
+                            </li>
+                            <li>
+                                <picture>
+                                    <source media="(prefers-reduced-motion: reduce)" srcset="assets/factions/personnages/chercheur.png">
+                                    <img src="assets/factions/personnages/chercheur.gif" alt="" width="64" height="64" loading="lazy" decoding="async">
+                                </picture>
+                                <span>Chercheur</span>
+                            </li>
+                            <li>
+                                <picture>
+                                    <source media="(prefers-reduced-motion: reduce)" srcset="assets/factions/personnages/chercheuse.png">
+                                    <img src="assets/factions/personnages/chercheuse.gif" alt="" width="64" height="64" loading="lazy" decoding="async">
+                                </picture>
+                                <span>Chercheuse</span>
+                            </li>
+                        </ul>
                     </div>
-                    <span class="faction-list__signal">Signal fort et stable</span>
-                </article>
-                <article>
-                    <img class="faction-list__logo" src="assets/factions/dernier-rempart.png" alt="" width="88" height="88" loading="lazy" decoding="async">
-                    <div>
-                        <h3>Le Dernier Rempart</h3>
-                        <p>Né parmi les survivants, le Dernier Rempart veut protéger les populations humaines. Pour ses membres, éliminer les Outlings près des zones habitées relève de la prévention.</p>
+                </details>
+                <details class="faction-list__item" name="factions-azurnox">
+                    <summary class="faction-list__summary">
+                        <img class="faction-list__logo" src="assets/factions/dernier-rempart.png" alt="" width="88" height="88" loading="lazy" decoding="async">
+                        <span class="faction-list__name">Le Dernier Rempart</span>
+                        <span class="faction-list__signal">Signal moyen, mais stable</span>
+                    </summary>
+                    <div class="faction-list__details">
+                        <p>Le Dernier Rempart s'est donné pour mission de protéger les populations humaines.</p>
+                        <p>En construction</p>
                     </div>
-                    <span class="faction-list__signal">Signal moyen, mais stable</span>
-                </article>
-                <article>
-                    <span class="faction-list__logo faction-list__logo--inconnu" aria-hidden="true">?</span>
-                    <div>
-                        <h3>Les Mercenaires</h3>
-                        <p>Les Mercenaires forment des groupes indépendants. Chacun remplit ses propres contrats et échange des ressources pour son compte.</p>
+                </details>
+                <details class="faction-list__item" name="factions-azurnox">
+                    <summary class="faction-list__summary">
+                        <span class="faction-list__logo faction-list__logo--inconnu" aria-hidden="true">?</span>
+                        <span class="faction-list__name">Les Mercenaires</span>
+                        <span class="faction-list__signal">Signal moyen, mais stable</span>
+                    </summary>
+                    <div class="faction-list__details">
+                        <p>Ces groupes indépendants remplissent des contrats pour leur propre compte.</p>
+                        <h3>Personnages principaux</h3>
+                        <ul class="faction-roster">
+                            <li>
+                                <div class="faction-roster__sprites">
+                                    <picture>
+                                        <source media="(prefers-reduced-motion: reduce)" srcset="assets/factions/personnages/hendrick.png">
+                                        <img src="assets/factions/personnages/hendrick.gif" alt="" width="64" height="64" loading="lazy" decoding="async">
+                                    </picture>
+                                    <picture>
+                                        <source media="(prefers-reduced-motion: reduce)" srcset="assets/factions/personnages/casca.png">
+                                        <img src="assets/factions/personnages/casca.gif" alt="" width="64" height="64" loading="lazy" decoding="async">
+                                    </picture>
+                                </div>
+                                <span>Hendrick et Casca</span>
+                            </li>
+                            <li>
+                                <div class="faction-roster__sprites">
+                                    <picture>
+                                        <source media="(prefers-reduced-motion: reduce)" srcset="assets/factions/personnages/jericho.png">
+                                        <img src="assets/factions/personnages/jericho.gif" alt="" width="64" height="64" loading="lazy" decoding="async">
+                                    </picture>
+                                    <picture>
+                                        <source media="(prefers-reduced-motion: reduce)" srcset="assets/factions/personnages/desosseur.png">
+                                        <img src="assets/factions/personnages/desosseur.gif" alt="" width="64" height="64" loading="lazy" decoding="async">
+                                    </picture>
+                                </div>
+                                <span>Jericho et Désosseur</span>
+                            </li>
+                        </ul>
                     </div>
-                    <span class="faction-list__signal">Signal moyen, mais stable</span>
-                </article>
-                <article>
-                    <img class="faction-list__logo" src="assets/factions/spo.png" alt="" width="88" height="88" loading="lazy" decoding="async">
-                    <div>
-                        <h3>S.P.O.</h3>
-                        <p>La Société Protectrice des Outlings soigne les individus blessés et abrite les lignées menacées dans ses refuges. Elle s'oppose à leur élimination préventive.</p>
+                </details>
+                <details class="faction-list__item" name="factions-azurnox">
+                    <summary class="faction-list__summary">
+                        <img class="faction-list__logo" src="assets/factions/spo.png" alt="" width="88" height="88" loading="lazy" decoding="async">
+                        <span class="faction-list__name">S.P.O.</span>
+                        <span class="faction-list__signal">Signal moyen, mais stable</span>
+                    </summary>
+                    <div class="faction-list__details">
+                        <p>La Société Protectrice des Outlings recueille et soigne les Outlings blessés. Ses refuges abritent les lignées menacées.</p>
+                        <h3>Personnages principaux</h3>
+                        <ul class="faction-roster">
+                            <li>
+                                <picture>
+                                    <source media="(prefers-reduced-motion: reduce)" srcset="assets/factions/personnages/ninah.png">
+                                    <img src="assets/factions/personnages/ninah.gif" alt="" width="64" height="64" loading="lazy" decoding="async">
+                                </picture>
+                                <span>Ninah</span>
+                                <small>À la tête de la S.P.O.</small>
+                            </li>
+                            <li>
+                                <picture>
+                                    <source media="(prefers-reduced-motion: reduce)" srcset="assets/factions/personnages/orphelie.png">
+                                    <img src="assets/factions/personnages/orphelie.gif" alt="" width="64" height="64" loading="lazy" decoding="async">
+                                </picture>
+                                <span>Orphélie</span>
+                                <small>Bras droit de Ninah</small>
+                            </li>
+                        </ul>
                     </div>
-                    <span class="faction-list__signal">Signal moyen, mais stable</span>
-                </article>
-                <article>
-                    <img class="faction-list__logo" src="assets/factions/voix-mortes.png" alt="" width="88" height="88" loading="lazy" decoding="async">
-                    <div>
-                        <h3>Les Voix Mortes</h3>
-                        <p>Ce réseau clandestin recueille des témoignages et diffuse les informations que la Fédération cherche à étouffer.</p>
+                </details>
+                <details class="faction-list__item" name="factions-azurnox">
+                    <summary class="faction-list__summary">
+                        <img class="faction-list__logo" src="assets/factions/voix-mortes.png" alt="" width="88" height="88" loading="lazy" decoding="async">
+                        <span class="faction-list__name">Les Voix Mortes</span>
+                        <span class="faction-list__signal">Signal instable</span>
+                    </summary>
+                    <div class="faction-list__details">
+                        <p>Ce réseau clandestin préserve et diffuse des témoignages que d'autres voudraient faire taire.</p>
+                        <h3>Personnages principaux</h3>
+                        <ul class="faction-roster">
+                            <li>
+                                <picture>
+                                    <source media="(prefers-reduced-motion: reduce)" srcset="assets/factions/personnages/solene.png">
+                                    <img src="assets/factions/personnages/solene.gif" alt="" width="64" height="64" loading="lazy" decoding="async">
+                                </picture>
+                                <span>Solène</span>
+                            </li>
+                        </ul>
                     </div>
-                    <span class="faction-list__signal">Signal instable</span>
-                </article>
+                </details>
+                <details class="faction-list__item" name="factions-azurnox">
+                    <summary class="faction-list__summary">
+                        <img class="faction-list__logo" src="assets/factions/personnages/villageois.png" alt="" width="88" height="88" loading="lazy" decoding="async">
+                        <span class="faction-list__name">Les citoyens d'Azurnox</span>
+                    </summary>
+                    <div class="faction-list__details">
+                        <p>Les habitants d'Azurnox s'organisent pour faire vivre leurs communautés depuis la Rupture.</p>
+                        <h3>Quelques habitants</h3>
+                        <ul class="faction-roster">
+                            <li>
+                                <picture>
+                                    <source media="(prefers-reduced-motion: reduce)" srcset="assets/factions/personnages/villageois.png">
+                                    <img src="assets/factions/personnages/villageois.gif" alt="" width="64" height="64" loading="lazy" decoding="async">
+                                </picture>
+                                <span>Villageois</span>
+                            </li>
+                            <li>
+                                <picture>
+                                    <source media="(prefers-reduced-motion: reduce)" srcset="assets/factions/personnages/cuisinier.png">
+                                    <img src="assets/factions/personnages/cuisinier.gif" alt="" width="64" height="64" loading="lazy" decoding="async">
+                                </picture>
+                                <span>Cuisinier</span>
+                            </li>
+                            <li>
+                                <picture>
+                                    <source media="(prefers-reduced-motion: reduce)" srcset="assets/factions/personnages/manutentionnaire.png">
+                                    <img src="assets/factions/personnages/manutentionnaire.gif" alt="" width="64" height="64" loading="lazy" decoding="async">
+                                </picture>
+                                <span>Manutentionnaire</span>
+                            </li>
+                        </ul>
+                    </div>
+                </details>
             </div>
         </section>
 
