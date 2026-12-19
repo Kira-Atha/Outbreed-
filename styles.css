@@ -1062,14 +1062,51 @@ h3 {
     font: 600 0.75rem/1 var(--mono);
 }
 
+.archive-videos,
 .archive-timeline {
     margin-top: clamp(4rem, 8vw, 7rem);
     scroll-margin-top: 6rem;
 }
 
+.archive-videos h2,
 .archive-timeline h2 {
     margin-bottom: 1.75rem;
     font-size: clamp(1.8rem, 4vw, 3rem);
+}
+
+.archive-video {
+    min-width: 0;
+    margin: 0;
+    border: 1px solid var(--line);
+    background: var(--ink-soft);
+}
+
+.archive-video video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background: #000;
+    object-fit: contain;
+}
+
+.archive-video figcaption {
+    padding: 1rem;
+    border-top: 1px solid var(--line);
+}
+
+.archive-video h3 {
+    margin: 0.4rem 0;
+    font-size: 1.3rem;
+}
+
+.archive-video p {
+    margin: 0;
+    color: var(--text-dim);
+}
+
+.archive-video .archive-video__status {
+    color: var(--green-bright);
+    font: 600 0.72rem/1.5 var(--mono);
 }
 
 .archive-timeline__layout {
