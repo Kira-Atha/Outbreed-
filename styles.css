@@ -968,6 +968,7 @@ h3 {
 
 .faction-roster li {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     justify-items: center;
     align-content: start;
     gap: 0.35rem;
@@ -989,6 +990,11 @@ h3 {
     width: var(--character-preview-size);
     max-width: 100%;
     min-width: 0;
+}
+
+.faction-roster__sprites > picture:first-child {
+    flex-shrink: 0;
+    max-width: 75%;
 }
 
 .faction-roster .faction-roster__companion {
