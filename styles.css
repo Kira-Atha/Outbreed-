@@ -791,13 +791,6 @@ h3 {
     padding: 0.35rem;
 }
 
-.family-card__mark {
-    color: var(--family-color);
-    font: 700 3.3rem/1 var(--mono);
-    letter-spacing: -0.08em;
-    text-shadow: 0 0 2rem color-mix(in srgb, var(--family-color) 60%, transparent);
-}
-
 .family-card--ember { --family-color: #ff866f; }
 .family-card--spore { --family-color: #c79cff; }
 .family-card--stone { --family-color: #d0b189; }
