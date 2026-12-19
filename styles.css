@@ -16,6 +16,7 @@
     --danger: #f05252;
     --amber: #f4c742;
     --max-width: 1180px;
+    --character-preview-size: 12rem;
     --radius: 2px;
     --mono: "Cascadia Mono", "Lucida Console", "Courier New", monospace;
     --sans: Inter, "Segoe UI", Arial, sans-serif;
@@ -955,10 +956,14 @@ h3 {
 .faction-roster {
     display: grid;
     gap: 0.75rem;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 11rem), 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
     padding: 0;
     margin: 0;
     list-style: none;
+}
+
+.faction-roster--duos {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
 }
 
 .faction-roster li {
@@ -974,18 +979,32 @@ h3 {
 
 .faction-roster__sprites {
     display: flex;
+    align-items: flex-end;
     justify-content: center;
     gap: 0.5rem;
+    max-width: 100%;
+}
+
+.faction-roster picture {
+    width: var(--character-preview-size);
+    max-width: 100%;
+    min-width: 0;
+}
+
+.faction-roster .faction-roster__companion {
+    width: 6.5rem;
 }
 
 .faction-roster img {
-    width: 64px;
-    height: 64px;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
     object-fit: contain;
     image-rendering: pixelated;
 }
 
 .faction-roster small {
+    max-width: 28ch;
     color: var(--text-dim);
 }
 
@@ -1002,8 +1021,8 @@ h3 {
 
 .archive-card > img {
     inset: 50% auto auto 50%;
-    width: 12rem;
-    height: 12rem;
+    width: var(--character-preview-size);
+    height: var(--character-preview-size);
     transform: translate(-50%, -58%);
 }
 
